@@ -2,8 +2,17 @@ body{
   padding: 5%;
   text-align: center;
 }
-a {
-  padding: 2%;
+.title{
+  color: blue;
+  margin-top: 0%;
+  font-size: 2em;
+}
+#logo{
+  width: 4em;
+}
+#img-header{
+  width: 90%;
+  display: overflow;
 }
 .card {
   /* shadows to create the "card" effect */
@@ -25,13 +34,34 @@ a {
   display: flex;
 }
 #sidebar{
-  width: 30%;
+  float: left;
   text-align: left;
+  margin-right: 2em;
 }
 #main-box{
   display: flex;
 }
+a{
+   text-decoration: none;
+   color: rgb(5, 3, 50);
+}
+.link{
+ color: black;
+}
 .link:hover{
   color: blue;
+}
+
+/* making the website responsive*/
+@media (max-width: 990px) {
+  /*don't show item in grid format */
+    #first-rowbox, #second-rowbox{
+      flex-direction: column;
+    }
+    /* don't show sidebar */
+    #sidebar{
+      display: none;
+    }
+
 }
 
